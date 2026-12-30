@@ -1,0 +1,41 @@
+现场验收用 3 张真实花卉图片（未参与训练 / 验证 / 测试）
+==================================================================
+用途：评阅或现场验收时，用以下 3 张独立真实照片直接在网页前端上传，验证本地模型实时推理。
+来源：Pixabay / Pexels 公开免费图库，与 CIFAR-100 无任何关联；均非程序生成的虚拟图像。
+授权：Pixabay Content License / Pexels License，允许免费使用与教学展示，无需署名（此处仍注明出处）。
+零重复核验：与 dataset/dataset_manifest.csv 中 2990 张样本的 SHA-256 精确重复数 = 0；
+             dHash（Hamming 距离 <= 2 判近重复）最小距离见下表，全部远大于阈值 2。
+
+【demo_rose_pixabay.jpg】
+  真实类别：玫瑰    分辨率：1280x853
+  来源页面：https://pixabay.com/photos/rose-greengrass-nature-plant-3676655/
+  授权：Pixabay（免费使用许可，无需署名）
+  SHA-256：b94c5705a84a18b4c7ab2e76a00ccbb01513c6561f8871b8ca1e175c8dee5c3f
+  dHash：ce0e1e06474dc9e9；与训练集/验证集/测试集最小汉明距离：15
+  本地模型真实推理：玫瑰 62.40%，耗时 36.5 ms
+  Top-3：玫瑰 62.40% / 罂粟花（虞美人） 27.33% / 向日葵 5.22%
+
+【demo_sunflower_pexels.jpg】
+  真实类别：向日葵    分辨率：500x750
+  来源页面：https://www.pexels.com/photo/sunflower-in-a-field-19686926/
+  授权：Pexels License（免费使用，可商用，无需署名）
+  SHA-256：1d42df804c4de9661d8c141a75124c7c8d9e34d164a10a042e545d98cd2d76ee
+  dHash：3434de8e86fc1a1f；与训练集/验证集/测试集最小汉明距离：15
+  本地模型真实推理：向日葵 90.07%，耗时 28.9 ms
+  Top-3：向日葵 90.07% / 郁金香 5.23% / 罂粟花（虞美人） 2.38%
+
+【demo_tulip_pexels.jpg】
+  真实类别：郁金香    分辨率：1154x750
+  来源页面：https://www.pexels.com/photo/vibrant-pink-tulip-bloom-in-english-garden-38770034
+  授权：Pexels License（免费使用，可商用，无需署名）
+  SHA-256：a8ba5c429d4061e09c0b0a137a3c034a5b186f12d1de78b0aea3b24d04bda7a5
+  dHash：1333e92939331232；与训练集/验证集/测试集最小汉明距离：16
+  本地模型真实推理：郁金香 65.98%，耗时 26.6 ms
+  Top-3：郁金香 65.98% / 罂粟花（虞美人） 22.60% / 玫瑰 5.74%
+
+现场演示命令：
+  python src/app.py --host 127.0.0.1 --port 5000
+  浏览器打开 http://127.0.0.1:5000，依次上传本目录 3 张 jpg；
+  也可命令行：curl -F "file=@dataset/demo_images/demo_rose_pixabay.jpg" http://127.0.0.1:5000/predict
+
+说明：demo_contact_sheet.png 为 3 张图的带标注总览；demo_images_meta.json 为机器可读校验记录。

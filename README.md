@@ -56,6 +56,8 @@ python src/prepare_data.py --download
 
 脚本完成：MD5 校验 → 解析官方 pickle → RGB 统一与解码检查 → SHA-256 精确去重 + dHash（Hamming ≤ 2）近重复全局聚类去重 → **先去重再划分**（官方 train 500/类分层 80/20 为 train/val；官方 test 100/类为独立 test）→ 断言三集合无 SHA-256 与近重复交叉 → 输出 `dataset/dataset_manifest.csv`、`dataset/dataset_stats.json`、`dataset/splits/`、`dataset/samples/`（15 张带类别标注样例及拼图）。
 
+**现场验收用独立图片**：`dataset/demo_images/` 提供 3 张来自 Pixabay / Pexels 的真实花卉照片（玫瑰、向日葵、郁金香各 1 张），完全不参与训练、验证与测试；已校验与 manifest 2990 张样本 SHA-256 零重复、dHash 最小汉明距离 ≥15（近重复阈值为 2）。详见该目录 `现场验证图片说明.txt`、`demo_images_meta.json` 与 `demo_contact_sheet.png`。现场可直接上传这 3 张图片验证本地模型实时推理。
+
 ## 4. 模型训练（3 组独立实验）
 
 ```bash

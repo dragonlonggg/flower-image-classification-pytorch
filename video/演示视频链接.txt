@@ -27,7 +27,7 @@
 4:00～6:00 前端实时推理现场展示（硬性要求）
 - 运行：python src/app.py --host 127.0.0.1 --port 5000
 - 浏览器打开 http://127.0.0.1:5000，展示 /health 与 /model-info 返回模型状态与版本 flower-classifier-v1.0。
-- 上传一张未参与训练和测试的花卉图片（建议现场准备 3 张），展示实时类别、置信度、Top-3 与推理耗时。
+- 上传未参与训练和测试的花卉图片，展示实时类别、置信度、Top-3 与推理耗时；项目已备好 3 张独立真实照片：`dataset/demo_images/demo_rose_pixabay.jpg`、`demo_sunflower_pexels.jpg`、`demo_tulip_pexels.jpg`（附零重复校验与来源说明）。
 - 再上传一个非图片/损坏文件，展示明确错误提示；点击“重新选择”后再次预测，证明结果非写死。
 
 6:00～7:00 测试结果与错误案例

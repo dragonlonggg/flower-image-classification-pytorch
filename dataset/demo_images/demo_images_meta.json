@@ -1,0 +1,86 @@
+[
+  {
+    "file": "demo_rose_pixabay.jpg",
+    "truth_zh": "玫瑰",
+    "width": 1280,
+    "height": 853,
+    "sha256": "b94c5705a84a18b4c7ab2e76a00ccbb01513c6561f8871b8ca1e175c8dee5c3f",
+    "dhash": "ce0e1e06474dc9e9",
+    "min_manifest_dhash_distance": 15,
+    "source": "https://pixabay.com/photos/rose-greengrass-nature-plant-3676655/",
+    "license": "Pixabay（免费使用许可，无需署名）",
+    "prediction_zh": "玫瑰",
+    "confidence": 62.4,
+    "latency_ms": 36.5,
+    "top3": [
+      [
+        "玫瑰",
+        62.4
+      ],
+      [
+        "罂粟花（虞美人）",
+        27.33
+      ],
+      [
+        "向日葵",
+        5.22
+      ]
+    ]
+  },
+  {
+    "file": "demo_sunflower_pexels.jpg",
+    "truth_zh": "向日葵",
+    "width": 500,
+    "height": 750,
+    "sha256": "1d42df804c4de9661d8c141a75124c7c8d9e34d164a10a042e545d98cd2d76ee",
+    "dhash": "3434de8e86fc1a1f",
+    "min_manifest_dhash_distance": 15,
+    "source": "https://www.pexels.com/photo/sunflower-in-a-field-19686926/",
+    "license": "Pexels License（免费使用，可商用，无需署名）",
+    "prediction_zh": "向日葵",
+    "confidence": 90.07,
+    "latency_ms": 28.9,
+    "top3": [
+      [
+        "向日葵",
+        90.07
+      ],
+      [
+        "郁金香",
+        5.23
+      ],
+      [
+        "罂粟花（虞美人）",
+        2.38
+      ]
+    ]
+  },
+  {
+    "file": "demo_tulip_pexels.jpg",
+    "truth_zh": "郁金香",
+    "width": 1154,
+    "height": 750,
+    "sha256": "a8ba5c429d4061e09c0b0a137a3c034a5b186f12d1de78b0aea3b24d04bda7a5",
+    "dhash": "1333e92939331232",
+    "min_manifest_dhash_distance": 16,
+    "source": "https://www.pexels.com/photo/vibrant-pink-tulip-bloom-in-english-garden-38770034",
+    "license": "Pexels License（免费使用，可商用，无需署名）",
+    "prediction_zh": "郁金香",
+    "confidence": 65.98,
+    "latency_ms": 26.6,
+    "top3": [
+      [
+        "郁金香",
+        65.98
+      ],
+      [
+        "罂粟花（虞美人）",
+        22.6
+      ],
+      [
+        "玫瑰",
+        5.74
+      ]
+    ]
+  }
+]
