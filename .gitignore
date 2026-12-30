@@ -1,0 +1,14 @@
+# Official CIFAR-100 archive (161 MB) and extracted binary files (reproducible via src/prepare_data.py --download)
+dataset/raw/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

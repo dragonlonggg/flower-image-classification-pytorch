@@ -1,0 +1,45 @@
+演示视频链接：（待填写：请把 花卉图像分类系统_演示.mp4 配音后上传课程平台或长期有效网盘，把可访问链接与提取码写在此处）
+本地无声录屏：video/花卉图像分类系统_演示.mp4（7 分 00 秒，1920×1200，浏览器实时运行画面，真实前端推理与 TensorBoard）
+配套口播文稿：video/配音文稿.txt（按时间轴逐段对齐，约 1400 字，跟着念即可完成配音）
+建议提交文件名：班级_花卉图像分类系统_演示.mp4（含本人配音与屏幕录制）
+
+==================== 分镜与现场演示脚本 ====================
+
+0:00～0:40 项目介绍
+- 打开项目根目录与 README.md，说明选题「花卉图像分类系统」、应用场景与五类花卉。
+- 展示目录结构：src/、frontend/、dataset/、runs/、models/、report/、video/。
+- 打开开源仓库页面，确认源码链接真实有效且有多次提交记录。
+
+0:40～1:40 真实数据集证明
+- 打开 https://www.cs.toronto.edu/~kriz/cifar.html，说明 CIFAR-100 官方来源与引用要求、非商业研究使用限制。
+- 展示 dataset/dataset_stats.json 与 dataset/dataset_manifest.csv：3000 张原始样本按官方 flowers 超类筛选，SHA-256 + dHash 全局去重剔除 10 张近重复后保留 2990 张，train 1993 / val 499 / test 498，三集合零重复。
+- 展示 dataset/samples/samples_contact_sheet.png 与 15 张带类别标注样例图。
+
+1:40～2:40 模型结构与训练流程
+- 打开 src/model.py 与 src/train.py，指出 Dataset/DataLoader、transforms、forward/backward、optimizer.step()、CrossEntropyLoss、AdamW、CosineAnnealingLR、固定 seed=42、按验证集最佳保存 models/best_model.pth。
+- 说明最终按验证集准确率选出的模型为 MobileNetV2（2,230,277 参数，输入 3×224×224，5 类），ResNet18 作为对照基线。
+
+2:40～4:00 TensorBoard 现场展示（硬性要求）
+- 在项目根目录运行：tensorboard --logdir runs --port 6006
+- 浏览器打开 http://127.0.0.1:6006，依次勾选 resnet18_lr001_aug、resnet18_lr001_noaug、mobilenet_lr0005 三组日志。
+- 逐项展示 Loss/train、Loss/val、Accuracy/train、Accuracy/val、LearningRate，解释 E2 无增强时训练准确率快速达到 100%、过拟合更明显，E3 验证准确率最高 87.17%。
+
+4:00～6:00 前端实时推理现场展示（硬性要求）
+- 运行：python src/app.py --host 127.0.0.1 --port 5000
+- 浏览器打开 http://127.0.0.1:5000，展示 /health 与 /model-info 返回模型状态与版本 flower-classifier-v1.0。
+- 上传一张未参与训练和测试的花卉图片（建议现场准备 3 张），展示实时类别、置信度、Top-3 与推理耗时。
+- 再上传一个非图片/损坏文件，展示明确错误提示；点击“重新选择”后再次预测，证明结果非写死。
+
+6:00～7:00 测试结果与错误案例
+- 运行：python src/evaluate.py --checkpoint models/best_model.pth
+- 展示测试集指标（Top-1 / Top-3 / Macro-F1）、混淆矩阵、正确案例与错误案例，结合 32×32 低分辨率与花瓣颜色相近解释误判原因。
+
+7:00～8:00 总结与改进
+- 总结完整链路与复现命令（见 README.md 第 10 节/报告第 10 节）。
+- 说明不足：原始分辨率低、复杂背景泛化有限；改进方向：高分辨率数据、难例挖掘、置信度校准与人工复核。
+
+==================== 提交前自查 ====================
+□ 视频中现场打开 TensorBoard 展示三条真实 Loss 曲线（非报告截图）
+□ 视频中现场启动前端并上传未参与训练的图片完成真实推理
+□ 声音与画面清晰，MP4 可正常播放
+□ 链接长期有效，已把真实链接/提取码替换到本文件第一行

@@ -1,0 +1,17 @@
+{
+  "arch": "resnet18",
+  "pretrained": true,
+  "lr": 0.001,
+  "aug": false,
+  "epochs": 15,
+  "batch_size": 32,
+  "seed": 42,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "loss": "CrossEntropyLoss(label_smoothing=0.05)",
+  "scheduler": "CosineAnnealingLR",
+  "input_size": 224,
+  "num_classes": 5,
+  "params": 11179077,
+  "device": "cpu"
+}

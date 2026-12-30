@@ -1,0 +1,385 @@
+{
+  "checkpoint": "models/best_model.pth",
+  "arch": "mobilenetv2",
+  "model_version": "flower-classifier-v1.0",
+  "experiment": "mobilenet_lr0005",
+  "best_epoch": 15,
+  "params": 2230277,
+  "test_samples": 498,
+  "test_loss": 0.582029623439513,
+  "top1_accuracy": 0.857429718875502,
+  "top3_accuracy": 0.9859437751004017,
+  "macro_precision": 0.8583228025611895,
+  "macro_recall": 0.857030303030303,
+  "macro_f1": 0.8559949148918099,
+  "confusion_matrix": [
+    [
+      92,
+      0,
+      3,
+      2,
+      3
+    ],
+    [
+      5,
+      76,
+      8,
+      1,
+      9
+    ],
+    [
+      4,
+      3,
+      87,
+      0,
+      6
+    ],
+    [
+      0,
+      1,
+      1,
+      98,
+      0
+    ],
+    [
+      7,
+      6,
+      11,
+      1,
+      74
+    ]
+  ],
+  "per_class": {
+    "orchid": {
+      "precision": 0.8518518518518519,
+      "recall": 0.92,
+      "f1": 0.8846153846153846,
+      "support": 100
+    },
+    "poppy": {
+      "precision": 0.8837209302325582,
+      "recall": 0.7676767676767676,
+      "f1": 0.8216216216216217,
+      "support": 99
+    },
+    "rose": {
+      "precision": 0.7909090909090909,
+      "recall": 0.87,
+      "f1": 0.8285714285714286,
+      "support": 100
+    },
+    "sunflower": {
+      "precision": 0.9607843137254902,
+      "recall": 0.98,
+      "f1": 0.9702970297029703,
+      "support": 100
+    },
+    "tulip": {
+      "precision": 0.8043478260869565,
+      "recall": 0.7474747474747475,
+      "f1": 0.774869109947644,
+      "support": 99
+    }
+  },
+  "cpu_batch_latency_ms_mean": 7.85016310763985,
+  "cpu_single_latency_ms_mean": 14.068085000053543,
+  "correct_examples": [
+    {
+      "rel_path": "dataset/splits/test/poppy/poppy_test_09639.png",
+      "true_class": "poppy",
+      "pred_class": "poppy",
+      "confidence": 0.9995436072349548,
+      "correct": true,
+      "top3": [
+        {
+          "class": "poppy",
+          "score": 0.9995436072349548
+        },
+        {
+          "class": "sunflower",
+          "score": 0.00019885727670043707
+        },
+        {
+          "class": "orchid",
+          "score": 0.00014715560246258974
+        }
+      ]
+    },
+    {
+      "rel_path": "dataset/splits/test/tulip/tulip_test_07814.png",
+      "true_class": "tulip",
+      "pred_class": "tulip",
+      "confidence": 0.9991505146026611,
+      "correct": true,
+      "top3": [
+        {
+          "class": "tulip",
+          "score": 0.9991505146026611
+        },
+        {
+          "class": "orchid",
+          "score": 0.00030299409991130233
+        },
+        {
+          "class": "sunflower",
+          "score": 0.000297638209303841
+        }
+      ]
+    },
+    {
+      "rel_path": "dataset/splits/test/poppy/poppy_test_05476.png",
+      "true_class": "poppy",
+      "pred_class": "poppy",
+      "confidence": 0.9991081357002258,
+      "correct": true,
+      "top3": [
+        {
+          "class": "poppy",
+          "score": 0.9991081357002258
+        },
+        {
+          "class": "rose",
+          "score": 0.0003389580815564841
+        },
+        {
+          "class": "sunflower",
+          "score": 0.00022777325648348778
+        }
+      ]
+    },
+    {
+      "rel_path": "dataset/splits/test/tulip/tulip_test_08452.png",
+      "true_class": "tulip",
+      "pred_class": "tulip",
+      "confidence": 0.9983323216438293,
+      "correct": true,
+      "top3": [
+        {
+          "class": "tulip",
+          "score": 0.9983323216438293
+        },
+        {
+          "class": "sunflower",
+          "score": 0.0005062310956418514
+        },
+        {
+          "class": "rose",
+          "score": 0.0004382433253340423
+        }
+      ]
+    },
+    {
+      "rel_path": "dataset/splits/test/tulip/tulip_test_06551.png",
+      "true_class": "tulip",
+      "pred_class": "tulip",
+      "confidence": 0.9981443881988525,
+      "correct": true,
+      "top3": [
+        {
+          "class": "tulip",
+          "score": 0.9981443881988525
+        },
+        {
+          "class": "sunflower",
+          "score": 0.0009970919927582145
+        },
+        {
+          "class": "poppy",
+          "score": 0.0005083329160697758
+        }
+      ]
+    },
+    {
+      "rel_path": "dataset/splits/test/poppy/poppy_test_03521.png",
+      "true_class": "poppy",
+      "pred_class": "poppy",
+      "confidence": 0.9979891777038574,
+      "correct": true,
+      "top3": [
+        {
+          "class": "poppy",
+          "score": 0.9979891777038574
+        },
+        {
+          "class": "sunflower",
+          "score": 0.0008185808546841145
+        },
+        {
+          "class": "rose",
+          "score": 0.0007235847879201174
+        }
+      ]
+    }
+  ],
+  "error_examples": [
+    {
+      "rel_path": "dataset/splits/test/rose/rose_test_03512.png",
+      "true_class": "rose",
+      "pred_class": "poppy",
+      "confidence": 0.9939145445823669,
+      "correct": false,
+      "top3": [
+        {
+          "class": "poppy",
+          "score": 0.9939145445823669
+        },
+        {
+          "class": "rose",
+          "score": 0.0037541198544204235
+        },
+        {
+          "class": "sunflower",
+          "score": 0.0013663157587870955
+        }
+      ]
+    },
+    {
+      "rel_path": "dataset/splits/test/tulip/tulip_test_06927.png",
+      "true_class": "tulip",
+      "pred_class": "orchid",
+      "confidence": 0.981137752532959,
+      "correct": false,
+      "top3": [
+        {
+          "class": "orchid",
+          "score": 0.981137752532959
+        },
+        {
+          "class": "sunflower",
+          "score": 0.007805529981851578
+        },
+        {
+          "class": "poppy",
+          "score": 0.004095359239727259
+        }
+      ]
+    },
+    {
+      "rel_path": "dataset/splits/test/tulip/tulip_test_01598.png",
+      "true_class": "tulip",
+      "pred_class": "rose",
+      "confidence": 0.9745153784751892,
+      "correct": false,
+      "top3": [
+        {
+          "class": "rose",
+          "score": 0.9745153784751892
+        },
+        {
+          "class": "tulip",
+          "score": 0.009549121372401714
+        },
+        {
+          "class": "poppy",
+          "score": 0.0074236830696463585
+        }
+      ]
+    },
+    {
+      "rel_path": "dataset/splits/test/tulip/tulip_test_07773.png",
+      "true_class": "tulip",
+      "pred_class": "poppy",
+      "confidence": 0.968326985836029,
+      "correct": false,
+      "top3": [
+        {
+          "class": "poppy",
+          "score": 0.968326985836029
+        },
+        {
+          "class": "tulip",
+          "score": 0.014782228507101536
+        },
+        {
+          "class": "sunflower",
+          "score": 0.010458754375576973
+        }
+      ]
+    },
+    {
+      "rel_path": "dataset/splits/test/tulip/tulip_test_00005.png",
+      "true_class": "tulip",
+      "pred_class": "orchid",
+      "confidence": 0.9590154886245728,
+      "correct": false,
+      "top3": [
+        {
+          "class": "orchid",
+          "score": 0.9590154886245728
+        },
+        {
+          "class": "sunflower",
+          "score": 0.01534298062324524
+        },
+        {
+          "class": "tulip",
+          "score": 0.014528617262840271
+        }
+      ]
+    },
+    {
+      "rel_path": "dataset/splits/test/tulip/tulip_test_05823.png",
+      "true_class": "tulip",
+      "pred_class": "poppy",
+      "confidence": 0.9413890838623047,
+      "correct": false,
+      "top3": [
+        {
+          "class": "poppy",
+          "score": 0.9413890838623047
+        },
+        {
+          "class": "orchid",
+          "score": 0.03989487513899803
+        },
+        {
+          "class": "tulip",
+          "score": 0.010780898854136467
+        }
+      ]
+    },
+    {
+      "rel_path": "dataset/splits/test/sunflower/sunflower_test_08616.png",
+      "true_class": "sunflower",
+      "pred_class": "poppy",
+      "confidence": 0.9309287071228027,
+      "correct": false,
+      "top3": [
+        {
+          "class": "poppy",
+          "score": 0.9309287071228027
+        },
+        {
+          "class": "sunflower",
+          "score": 0.06349482387304306
+        },
+        {
+          "class": "tulip",
+          "score": 0.0039006054867058992
+        }
+      ]
+    },
+    {
+      "rel_path": "dataset/splits/test/tulip/tulip_test_07940.png",
+      "true_class": "tulip",
+      "pred_class": "poppy",
+      "confidence": 0.9253703355789185,
+      "correct": false,
+      "top3": [
+        {
+          "class": "poppy",
+          "score": 0.9253703355789185
+        },
+        {
+          "class": "tulip",
+          "score": 0.03798672929406166
+        },
+        {
+          "class": "sunflower",
+          "score": 0.02334950864315033
+        }
+      ]
+    }
+  ],
+  "device": "cpu"
+}

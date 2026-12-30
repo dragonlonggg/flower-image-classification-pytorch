@@ -1,0 +1,79 @@
+{
+  "dataset": "CIFAR-100 official 'flowers' superclass (5 fine classes)",
+  "official_source": "https://www.cs.toronto.edu/~kriz/cifar.html",
+  "download_url": "https://cave.cs.toronto.edu/kriz/cifar-100-python.tar.gz",
+  "archive_md5": "eb9058c3a382ffc7106e4002c42a8d85",
+  "citation": "Alex Krizhevsky, Learning Multiple Layers of Features from Tiny Images, 2009",
+  "license_note": "No SPDX license on official page; academic research use with required citation; parent 80M Tiny Images withdrawn by MIT in 2020; non-commercial course use only.",
+  "seed": 42,
+  "split_rule": "official train(500/class) -> 80% train / 20% val stratified; official test(100/class) -> test",
+  "cleaning": {
+    "collected_raw": 3000,
+    "exact_duplicates_removed": 0,
+    "near_duplicate_pairs": 16,
+    "near_duplicates_removed": 10,
+    "total_removed": 10,
+    "kept_before_split": 2990,
+    "dhash_threshold": 2,
+    "exact_sha256_overlaps": {
+      "train-val": 0,
+      "train-test": 0,
+      "val-test": 0
+    },
+    "near_dhash_overlaps": {
+      "train-val": 0,
+      "train-test": 0,
+      "val-test": 0
+    }
+  },
+  "class_counts": {
+    "orchid": {
+      "fine_id": 54,
+      "zh": "兰花",
+      "train": 399,
+      "val": 100,
+      "test": 100,
+      "total": 599
+    },
+    "poppy": {
+      "fine_id": 62,
+      "zh": "罂粟花（虞美人）",
+      "train": 399,
+      "val": 100,
+      "test": 99,
+      "total": 598
+    },
+    "rose": {
+      "fine_id": 70,
+      "zh": "玫瑰",
+      "train": 400,
+      "val": 100,
+      "test": 100,
+      "total": 600
+    },
+    "sunflower": {
+      "fine_id": 82,
+      "zh": "向日葵",
+      "train": 395,
+      "val": 99,
+      "test": 100,
+      "total": 594
+    },
+    "tulip": {
+      "fine_id": 92,
+      "zh": "郁金香",
+      "train": 400,
+      "val": 100,
+      "test": 99,
+      "total": 599
+    }
+  },
+  "split_totals": {
+    "train": 1993,
+    "val": 499,
+    "test": 498
+  },
+  "manifest_rows": 2990,
+  "sample_images": 15,
+  "generated_at": "2026-12-29 14:21:47"
+}

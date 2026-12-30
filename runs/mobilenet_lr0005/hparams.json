@@ -1,0 +1,17 @@
+{
+  "arch": "mobilenetv2",
+  "pretrained": true,
+  "lr": 0.0005,
+  "aug": true,
+  "epochs": 15,
+  "batch_size": 32,
+  "seed": 42,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "loss": "CrossEntropyLoss(label_smoothing=0.05)",
+  "scheduler": "CosineAnnealingLR",
+  "input_size": 224,
+  "num_classes": 5,
+  "params": 2230277,
+  "device": "cpu"
+}
