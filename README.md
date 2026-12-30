@@ -2,7 +2,7 @@
 
 深度学习案例课程项目：基于真实公开数据集 **CIFAR-100 官方 `flowers` 超类子集**（5 类、3000 张真实图像），完成数据清洗与无泄漏划分、PyTorch 迁移学习训练（ResNet18 与 MobileNetV2 对照）、TensorBoard 实验对比、按验证集准确率选择最佳权重、单图推理、Flask 后端与原生 HTML/CSS/JS 前端实时预测。
 
-> **开源仓库链接**：见 `source_repository.txt`（提交前须填写真实可访问的 GitHub/Gitee/GitLab 地址并保留完整提交历史；本仓库链接由项目完成人创建并填写，不得伪造）。
+> **开源仓库链接**：https://github.com/dragonlonggg/flower-image-classification-pytorch.git （公开，含完整源码与提交历史；同时见 `source_repository.txt`）。
 
 ## 1. 项目简介
 
@@ -130,4 +130,4 @@ model, ckpt = load_checkpoint(BEST_MODEL_PATH, device="cpu")
 2. 数据集存在近重复图片，已通过 SHA-256 + dHash 全局去重并在划分后断言零交叉；实际剔除数量见 `dataset/dataset_stats.json`。
 3. 原始 161 MB 归档保存在 `dataset/raw/`，体积较大，提交压缩包时可排除该目录；运行 `python src/prepare_data.py --download` 可重新下载并复现划分。
 4. `video/花卉图像分类系统_演示.mp4`（7 分 00 秒无声真实运行录屏）与 `video/配音文稿.txt`（按时间轴逐段对齐的口播稿）已备好，完成人照稿配音后上传课程平台或网盘，并把真实链接填入 `video/演示视频链接.txt` 第一行。
-5. `source_repository.txt` 中的占位信息须由项目完成人替换为真实开源仓库地址。
+5. `source_repository.txt` 已填写真实公开仓库地址；如需改名或迁移仓库，请同步更新本文件、报告与 Git 远程地址。
