@@ -3,5 +3,5 @@
 仓库可见性：公开
 
 说明：
-1. 本仓库包含完整源码（src/、frontend/）、数据处理清单与样例（dataset/）、3 组真实 TensorBoard 日志（runs/）、最佳模型权重（models/）、Word 设计报告（report/）及演示视频与配音文稿（video/），保留完整 Git 提交历史，非单一压缩包。
+1. 本仓库包含完整源码（src/、frontend/）、数据处理清单与样例（dataset/）、3 组真实 TensorBoard 日志（runs/）、最佳模型权重（models/）、Word 设计报告（report/）及演示视频（video/），保留完整 Git 提交历史，非单一压缩包。
 2. 原始 161 MB 的 CIFAR-100 官方归档未纳入仓库（见 .gitignore），可按 README 命令运行 python src/prepare_data.py --download 重新下载并复现完全相同的数据划分。
